@@ -1,0 +1,113 @@
+
+
+=============Transc Information =============
+Print Time: 2023-10-31 08:45:25
+
+[08:45:25]GetLastError
+[08:45:25]USBName:E, idex:4, attachUSB_state:1
+[08:45:26]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-10-31 08:45:32
+
+[08:45:32]GetLastError
+[08:45:32]USBName:E, idex:4, attachUSB_state:1
+[08:45:33]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-10-31 08:45:48
+
+[08:45:48]GetLastError
+[08:45:48]USBName:E, idex:4, attachUSB_state:1
+[08:45:49]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-10-31 08:45:59
+
+[08:45:59]GetLastError
+[08:45:59]USBName:E, idex:4, attachUSB_state:1
+[08:46:00]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-10-31 08:46:29
+
+[08:46:29]GetLastError
+[08:46:29]USBName:E, idex:4, attachUSB_state:1
+[08:46:30]NULL
+[08:46:30]87
+[08:46:30]GetLastError
+[08:46:30]USBName:E, idex:4, attachUSB_state:1
+[08:46:31]NULL
+[08:46:31]GetLastError
+[08:46:31]USBName:E, idex:4, attachUSB_state:1
+[08:46:32]NULL
+[08:46:32]GetLastError
+[08:46:32]USBName:E, idex:4, attachUSB_state:1
+[08:46:33]NULL
+[08:46:33]GetLastError
+[08:46:33]USBName:E, idex:4, attachUSB_state:1
+[08:46:34]NULL
+[08:46:34]BT_AttachUSB: EnumerateHostControllers hostRet <= 0
+[08:46:42]BT_DriverName_IsCurrentFlag: GetPNPDriverIDByDriverName fail
+[08:46:53]GetLastError
+[08:46:53]USBName:E, idex:4, attachUSB_state:1
+[08:46:54]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-10-31 08:59:32
+
+[08:59:32]CreateFile hHubDevice null 
+
+
+=============Transc Information =============
+Print Time: 2023-10-31 09:12:37
+
+[09:12:37]87
+[09:12:37]deviceDesc NULL 
+[09:12:37]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+[09:12:53]GetLastError
+[09:12:53]USBName:G, idex:6, attachUSB_state:1
+[09:12:54]NULL
+[09:12:54]GetLastError
+[09:12:54]USBName:G, idex:6, attachUSB_state:1
+[09:12:55]NULL
+[09:12:55]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+
+
+=============Transc Information =============
+Print Time: 2023-10-31 09:12:57
+
+[09:12:57]87
+[09:12:57]deviceDesc NULL 
+[09:12:57]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+[09:13:01]BT_AttachUSB: GetPNPDriverIDByDriverName BT_FAIL
+[09:13:02]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+[09:13:02]87
+[09:13:02]deviceDesc NULL 
+[09:13:02]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+[09:13:03]87
+[09:13:03]deviceDesc NULL 
+[09:13:03]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+[09:13:03]87
+[09:13:03]deviceDesc NULL 
+[09:13:03]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+[09:13:08]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+[09:13:09]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+[09:13:21]GetLastError
+[09:13:21]USBName:G, idex:6, attachUSB_state:1
+[09:13:22]NULL
+[09:13:22]GetLastError
+[09:13:22]USBName:G, idex:6, attachUSB_state:1
+[09:13:23]NULL
+[09:13:24]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid
+
+
+=============Transc Information =============
+Print Time: 2023-10-31 09:14:22
+
+[09:14:22]BT_DriverName_IsCurrentFlag: The driver name is no current pid and  vid

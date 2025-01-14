@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "common.h": "c",
+        "mmc.h": "c",
+        "sections.h": "c",
+        "gpio.h": "c",
+        "errno.h": "c",
+        "ak_cpu.h": "c",
+        "libfdt.h": "c",
+        "ak_fb.h": "c",
+        "global_data.h": "c",
+        "array": "c",
+        "string": "c",
+        "string_view": "c"
+    }
+}

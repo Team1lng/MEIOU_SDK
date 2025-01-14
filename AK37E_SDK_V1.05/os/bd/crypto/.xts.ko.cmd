@@ -1,0 +1,1 @@
+cmd_crypto/xts.ko := arm-anykav500-linux-uclibcgnueabi-ld -EL -r  -T /home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/scripts/module-common.lds --build-id  -o crypto/xts.ko crypto/xts.o crypto/xts.mod.o

@@ -1,0 +1,1 @@
+cmd_drivers/net/ppp/ppp_async.ko := arm-anykav500-linux-uclibcgnueabi-ld -EL -r  -T /home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/scripts/module-common.lds --build-id  -o drivers/net/ppp/ppp_async.ko drivers/net/ppp/ppp_async.o drivers/net/ppp/ppp_async.mod.o

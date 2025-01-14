@@ -1,0 +1,122 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2022-4-27 11:30:05
+
+ss g_udisk_burnnum: 0
+[11:30:05]work number = 1
+[11:30:05]burn_mode = 1, eMedium = 1
+[11:30:05]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:30:56]end work number = 0
+[11:30:56]++Burn success++
+[11:30:56]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-4-27 11:34:57
+
+ss g_udisk_burnnum: 0
+[11:34:57]work number = 1
+[11:34:57]burn_mode = 1, eMedium = 1
+[11:34:57]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:35:42]end work number = 0
+[11:35:42]++Burn success++
+[11:35:42]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-4-27 11:42:31
+
+ss g_udisk_burnnum: 0
+[11:42:31]work number = 1
+[11:42:31]burn_mode = 1, eMedium = 1
+[11:42:31]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:43:15]end work number = 0
+[11:43:15]++Burn success++
+[11:43:15]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-4-27 11:47:42
+
+ss g_udisk_burnnum: 0
+[11:47:42]work number = 1
+[11:47:42]burn_mode = 1, eMedium = 1
+[11:47:42]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:48:26]end work number = 0
+[11:48:26]++Burn success++
+[11:48:26]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-4-27 13:47:14
+
+ss g_udisk_burnnum: 0
+[13:47:14]work number = 1
+[13:47:14]burn_mode = 1, eMedium = 1
+[13:47:15]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[13:47:16]burn_spiflash fail.
+[13:47:16]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-4-27 13:47:31
+
+ss g_udisk_burnnum: 0
+[13:47:31]work number = 1
+[13:47:31]burn_mode = 1, eMedium = 1
+[13:47:31]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[13:47:32]burn_spiflash fail.
+[13:47:32]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-4-27 13:47:52
+
+ss g_udisk_burnnum: 0
+[13:47:52]work number = 1
+[13:47:52]burn_mode = 1, eMedium = 1
+[13:47:52]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[13:47:53]burn_spiflash fail.
+[13:47:53]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-4-27 14:00:13
+
+ss g_udisk_burnnum: 0
+[14:00:13]work number = 1
+[14:00:13]burn_mode = 1, eMedium = 1
+[14:00:13]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[14:00:54]end work number = 0
+[14:00:54]++Burn success++
+[14:00:54]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-4-27 14:01:02
+
+ss g_udisk_burnnum: 0
+[14:01:02]work number = 1
+[14:01:02]burn_mode = 1, eMedium = 1
+[14:01:02]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[14:01:03]burn_spiflash fail.
+[14:01:03]close file
+
+
+

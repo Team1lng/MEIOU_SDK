@@ -1,0 +1,18 @@
+{
+    "files.associations": {
+        "typeinfo": "c",
+        "unordered_map": "c",
+        "unordered_set": "c",
+        "array": "c",
+        "string": "c",
+        "string_view": "c",
+        "malloc.h": "c",
+        "net_rand.h": "c",
+        "net.h": "c",
+        "common.h": "c",
+        "config.h": "c",
+        "config_defaults.h": "c",
+        "anycloud_ak37e.h": "c"
+    },
+    "commentTranslate.source": "Bing"
+}

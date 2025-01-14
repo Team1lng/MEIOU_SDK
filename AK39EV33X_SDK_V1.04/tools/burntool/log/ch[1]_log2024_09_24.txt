@@ -1,0 +1,39 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-24 10:23:00
+
+ss g_udisk_burnnum: 0
+[10:23:00]work number = 1
+[10:23:00]burn_mode = 1, eMedium = 1
+[10:23:00]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[10:23:56]end work number = 0
+[10:23:56]++Burn success++
+[10:23:56]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-24 10:24:02
+
+ss g_udisk_burnnum: 0
+[10:24:02]work number = 1
+[10:24:02]burn_mode = 1, eMedium = 1
+[10:24:02]Burn_GetRegValue fail
+[10:24:02]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-24 10:31:40
+
+ss g_udisk_burnnum: 0
+[10:31:40]work number = 1
+[10:31:40]burn_mode = 1, eMedium = 1
+[10:31:40]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[10:32:35]end work number = 0
+[10:32:35]++Burn success++
+[10:32:35]close file
+
+
+

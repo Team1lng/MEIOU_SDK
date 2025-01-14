@@ -1,0 +1,8 @@
+
+
+=============Transc Information =============
+Print Time: 2023-11-22 14:35:43
+
+[14:35:43]GetLastError
+[14:35:43]USBName:G, idex:6, attachUSB_state:1
+[14:35:44]NULL

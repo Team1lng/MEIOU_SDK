@@ -1,0 +1,89 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2023-10-31 08:45:26
+
+ss g_udisk_burnnum: 0
+[08:45:27]work number = 1
+[08:45:27]burn_mode = 1, eMedium = 1
+[08:45:27]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[08:45:30]burn_spiflash fail.
+[08:45:30]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-10-31 08:45:33
+
+ss g_udisk_burnnum: 0
+[08:45:33]work number = 1
+[08:45:33]burn_mode = 1, eMedium = 1
+[08:45:33]Burn_GetRegValue fail
+[08:45:33]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-10-31 08:45:49
+
+ss g_udisk_burnnum: 0
+[08:45:49]work number = 1
+[08:45:49]burn_mode = 1, eMedium = 1
+[08:45:49]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[08:45:55]burn_spiflash fail.
+[08:45:55]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-10-31 08:46:00
+
+ss g_udisk_burnnum: 0
+[08:46:00]work number = 1
+[08:46:00]burn_mode = 1, eMedium = 1
+[08:46:00]Burn_GetRegValue fail
+[08:46:00]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-10-31 08:46:54
+
+ss g_udisk_burnnum: 0
+[08:46:54]work number = 1
+[08:46:54]burn_mode = 1, eMedium = 1
+[08:46:54]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[08:47:52]end work number = 0
+[08:47:52]++Burn success++
+[08:47:52]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-10-31 09:12:55
+
+ss g_udisk_burnnum: 0
+[09:12:55]work number = 1
+[09:12:55]burn_mode = 1, eMedium = 1
+[09:12:55]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:12:57]burn_spiflash fail.
+[09:12:57]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-10-31 09:13:24
+
+ss g_udisk_burnnum: 0
+[09:13:24]work number = 1
+[09:13:24]burn_mode = 1, eMedium = 1
+[09:13:24]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:14:16]end work number = 0
+[09:14:16]++Burn success++
+[09:14:16]close file
+
+
+

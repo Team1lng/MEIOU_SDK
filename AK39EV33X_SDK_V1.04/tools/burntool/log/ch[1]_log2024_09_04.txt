@@ -1,0 +1,137 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 08:58:33
+
+ss g_udisk_burnnum: 0
+[08:58:33]work number = 1
+[08:58:33]burn_mode = 1, eMedium = 1
+[08:58:33]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[08:59:28]end work number = 0
+[08:59:28]++Burn success++
+[08:59:28]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 11:23:02
+
+ss g_udisk_burnnum: 0
+[11:23:02]work number = 1
+[11:23:02]burn_mode = 1, eMedium = 1
+[11:23:02]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:23:03]burn_spiflash fail.
+[11:23:03]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 11:23:05
+
+ss g_udisk_burnnum: 0
+[11:23:05]work number = 1
+[11:23:05]burn_mode = 1, eMedium = 1
+[11:23:05]Burn_GetRegValue fail
+[11:23:05]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 11:23:15
+
+ss g_udisk_burnnum: 0
+[11:23:16]work number = 1
+[11:23:16]burn_mode = 1, eMedium = 1
+[11:23:16]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:23:17]burn_spiflash fail.
+[11:23:17]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 11:33:15
+
+ss g_udisk_burnnum: 0
+[11:33:15]work number = 1
+[11:33:15]burn_mode = 1, eMedium = 1
+[11:33:15]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:33:16]burn_spiflash fail.
+[11:33:16]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 11:33:19
+
+ss g_udisk_burnnum: 0
+[11:33:19]work number = 1
+[11:33:19]burn_mode = 1, eMedium = 1
+[11:33:19]Burn_GetRegValue fail
+[11:33:19]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 11:34:12
+
+ss g_udisk_burnnum: 0
+[11:34:12]work number = 1
+[11:34:12]burn_mode = 1, eMedium = 1
+[11:34:12]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:34:18]burn_spiflash fail.
+[11:34:18]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 11:34:20
+
+ss g_udisk_burnnum: 0
+[11:34:21]work number = 1
+[11:34:21]burn_mode = 1, eMedium = 1
+[11:34:21]Burn_GetRegValue fail
+[11:34:21]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 11:35:54
+
+ss g_udisk_burnnum: 0
+[11:35:54]work number = 1
+[11:35:54]burn_mode = 1, eMedium = 1
+[11:35:54]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[11:35:55]burn_spiflash fail.
+[11:35:55]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 11:35:59
+
+ss g_udisk_burnnum: 0
+[11:35:59]work number = 1
+[11:35:59]burn_mode = 1, eMedium = 1
+[11:35:59]Burn_GetRegValue fail
+[11:35:59]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-9-4 16:44:27
+
+ss g_udisk_burnnum: 0
+[16:44:27]work number = 1
+[16:44:27]burn_mode = 1, eMedium = 1
+[16:44:27]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[16:45:30]end work number = 0
+[16:45:30]++Burn success++
+[16:45:30]close file
+
+
+

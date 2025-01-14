@@ -1,0 +1,22 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-22 08:16:19
+
+ss g_udisk_burnnum: 0
+[08:16:19]work number = 1
+[08:16:19]burn_mode = 1, eMedium = 1
+[08:17:19]Burn_SetRamParam fail
+[08:17:19]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-22 08:17:52
+
+ss g_udisk_burnnum: 0
+[08:17:52]work number = 1
+[08:17:52]burn_mode = 1, eMedium = 1
+[08:18:52]Burn_SetRamParam fail
+[08:18:52]close file
+
+
+

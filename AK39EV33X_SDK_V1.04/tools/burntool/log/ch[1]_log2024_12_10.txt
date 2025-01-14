@@ -1,0 +1,67 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2024-12-10 15:49:21
+
+ss g_udisk_burnnum: 0
+[15:49:21]work number = 1
+[15:49:21]burn_mode = 1, eMedium = 1
+[15:49:21]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[15:50:14]end work number = 0
+[15:50:14]++Burn success++
+[15:50:14]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-12-10 15:50:58
+
+ss g_udisk_burnnum: 0
+[15:50:58]work number = 1
+[15:50:58]burn_mode = 1, eMedium = 1
+[15:50:58]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[15:51:55]end work number = 0
+[15:51:55]++Burn success++
+[15:51:55]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-12-10 17:14:08
+
+ss g_udisk_burnnum: 0
+[17:14:08]work number = 1
+[17:14:08]burn_mode = 1, eMedium = 1
+[17:14:08]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[17:14:09]download producer fail.
+[17:14:09]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-12-10 17:14:39
+
+ss g_udisk_burnnum: 0
+[17:14:39]work number = 1
+[17:14:39]burn_mode = 1, eMedium = 1
+[17:14:39]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[17:14:39]download producer fail.
+[17:14:39]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2024-12-10 17:15:16
+
+ss g_udisk_burnnum: 0
+[17:15:16]work number = 1
+[17:15:16]burn_mode = 1, eMedium = 1
+[17:15:16]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[17:15:16]download producer fail.
+[17:15:16]close file
+
+
+

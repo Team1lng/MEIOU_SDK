@@ -1,0 +1,1 @@
+cmd_arch/arm/boot/compressed/piggy.xzkern := (cat arch/arm/boot/compressed/../Image | sh /home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/scripts/xz_wrap.sh && printf \\350\\003\\107\\000) > arch/arm/boot/compressed/piggy.xzkern || (rm -f arch/arm/boot/compressed/piggy.xzkern ; false)

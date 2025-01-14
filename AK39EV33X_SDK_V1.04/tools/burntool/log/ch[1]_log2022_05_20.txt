@@ -1,0 +1,84 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2022-5-20 08:13:14
+
+ss g_udisk_burnnum: 0
+[08:13:14]work number = 1
+[08:13:14]burn_mode = 1, eMedium = 1
+[08:13:15]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[08:13:57]end work number = 0
+[08:13:57]++Burn success++
+[08:13:57]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-5-20 08:51:32
+
+ss g_udisk_burnnum: 0
+[08:51:32]work number = 1
+[08:51:32]burn_mode = 1, eMedium = 1
+[08:51:32]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[08:52:15]end work number = 0
+[08:52:15]++Burn success++
+[08:52:15]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-5-20 09:06:20
+
+ss g_udisk_burnnum: 0
+[09:06:20]work number = 1
+[09:06:20]burn_mode = 1, eMedium = 1
+[09:06:20]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:07:03]end work number = 0
+[09:07:03]++Burn success++
+[09:07:03]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-5-20 09:15:07
+
+ss g_udisk_burnnum: 0
+[09:15:07]work number = 1
+[09:15:07]burn_mode = 1, eMedium = 1
+[09:15:07]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:15:50]end work number = 0
+[09:15:50]++Burn success++
+[09:15:50]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-5-20 09:24:56
+
+ss g_udisk_burnnum: 0
+[09:24:56]work number = 1
+[09:24:56]burn_mode = 1, eMedium = 1
+[09:24:56]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:25:39]end work number = 0
+[09:25:39]++Burn success++
+[09:25:39]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2022-5-20 09:28:49
+
+ss g_udisk_burnnum: 0
+[09:28:49]work number = 1
+[09:28:49]burn_mode = 1, eMedium = 1
+[09:28:49]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:29:32]end work number = 0
+[09:29:32]++Burn success++
+[09:29:32]close file
+
+
+

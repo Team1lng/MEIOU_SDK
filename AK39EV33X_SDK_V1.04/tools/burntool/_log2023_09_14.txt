@@ -1,0 +1,54 @@
+
+
+=============Transc Information =============
+Print Time: 2023-09-14 08:24:54
+
+[08:24:54]GetLastError
+[08:24:54]USBName:E, idex:4, attachUSB_state:1
+[08:24:55]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-09-14 08:24:58
+
+[08:24:58]GetLastError
+[08:24:58]USBName:E, idex:4, attachUSB_state:1
+[08:24:59]NULL
+[08:24:59]GetLastError
+[08:24:59]USBName:E, idex:4, attachUSB_state:1
+[08:25:00]NULL
+[08:25:00]BT_AttachUSB: EnumerateHostControllers hostRet <= 0
+[08:25:07]GetLastError
+[08:25:07]USBName:E, idex:4, attachUSB_state:1
+[08:25:08]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-09-14 08:26:06
+
+[08:26:06]GetLastError
+[08:26:06]USBName:E, idex:4, attachUSB_state:1
+[08:26:07]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-09-14 08:26:09
+
+[08:26:09]GetLastError
+[08:26:09]USBName:E, idex:4, attachUSB_state:1
+[08:26:10]NULL
+[08:26:10]GetLastError
+[08:26:10]USBName:E, idex:4, attachUSB_state:1
+[08:26:11]NULL
+[08:26:11]BT_AttachUSB: EnumerateHostControllers hostRet <= 0
+[08:32:51]GetLastError
+[08:32:51]USBName:E, idex:4, attachUSB_state:1
+[08:32:52]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-09-14 08:34:39
+
+[08:34:39]GetLastError
+[08:34:39]USBName:E, idex:4, attachUSB_state:1
+[08:34:40]NULL

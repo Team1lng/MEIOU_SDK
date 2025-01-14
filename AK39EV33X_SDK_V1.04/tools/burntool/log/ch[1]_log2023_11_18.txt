@@ -1,0 +1,86 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2023-11-18 09:15:03
+
+ss g_udisk_burnnum: 0
+[09:15:03]work number = 1
+[09:15:03]burn_mode = 1, eMedium = 1
+[09:15:03]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:15:04]burn_spiflash fail.
+[09:15:04]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-11-18 09:15:09
+
+ss g_udisk_burnnum: 0
+[09:15:09]work number = 1
+[09:15:09]burn_mode = 1, eMedium = 1
+[09:15:09]Burn_GetRegValue fail
+[09:15:09]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-11-18 09:15:21
+
+ss g_udisk_burnnum: 0
+[09:15:21]work number = 1
+[09:15:21]burn_mode = 1, eMedium = 1
+[09:15:21]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:15:22]burn_spiflash fail.
+[09:15:22]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-11-18 09:15:26
+
+ss g_udisk_burnnum: 0
+[09:15:26]work number = 1
+[09:15:26]burn_mode = 1, eMedium = 1
+[09:15:26]Burn_GetRegValue fail
+[09:15:26]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-11-18 09:15:39
+
+ss g_udisk_burnnum: 0
+[09:15:39]work number = 1
+[09:15:39]burn_mode = 1, eMedium = 1
+[09:15:39]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:15:40]burn_spiflash fail.
+[09:15:40]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-11-18 09:15:45
+
+ss g_udisk_burnnum: 0
+[09:15:45]work number = 1
+[09:15:45]burn_mode = 1, eMedium = 1
+[09:15:45]Burn_GetRegValue fail
+[09:15:45]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-11-18 09:20:30
+
+ss g_udisk_burnnum: 0
+[09:20:30]work number = 1
+[09:20:30]burn_mode = 1, eMedium = 1
+[09:20:30]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[09:21:15]end work number = 0
+[09:21:15]++Burn success++
+[09:21:15]close file
+
+
+

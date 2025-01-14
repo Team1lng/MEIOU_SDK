@@ -1,0 +1,94 @@
+
+
+=============Transc Information =============
+Print Time: 2024-04-15 15:24:03
+
+[15:24:03]GetLastError
+[15:24:03]USBName:F, idex:5, attachUSB_state:1
+[15:24:04]NULL
+[15:24:04]GetLastError
+[15:24:04]USBName:F, idex:5, attachUSB_state:1
+[15:24:05]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-04-15 16:09:37
+
+[16:09:37]GetLastError
+[16:09:37]USBName:F, idex:5, attachUSB_state:1
+[16:09:38]NULL
+[16:09:38]GetLastError
+[16:09:38]USBName:F, idex:5, attachUSB_state:1
+[16:09:39]NULL
+[16:10:28]BT_CommitTransc fail
+[16:10:28]BT_DownLoadCmd fail
+[16:10:28]BT_DownLoad fail
+
+
+=============Transc Information =============
+Print Time: 2024-04-15 16:10:31
+
+[16:10:31]GetLastError
+[16:10:31]USBName:E, idex:4, attachUSB_state:1
+[16:10:32]NULL
+[16:10:32]GetLastError
+[16:10:32]USBName:E, idex:4, attachUSB_state:1
+[16:10:33]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-04-15 16:13:20
+
+[16:13:20]GetLastError
+[16:13:20]USBName:F, idex:5, attachUSB_state:1
+[16:13:21]NULL
+[16:13:21]GetLastError
+[16:13:21]USBName:F, idex:5, attachUSB_state:1
+[16:13:22]NULL
+[16:13:59]BT_CommitTransc fail
+[16:13:59]BT_DownLoadCmd fail
+[16:13:59]BT_DownLoad fail
+
+
+=============Transc Information =============
+Print Time: 2024-04-15 16:14:38
+
+[16:14:38]GetLastError
+[16:14:38]USBName:F, idex:5, attachUSB_state:1
+[16:14:39]NULL
+[16:14:39]GetLastError
+[16:14:39]USBName:F, idex:5, attachUSB_state:1
+[16:14:40]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-04-15 16:15:09
+
+[16:15:09]GetLastError
+[16:15:09]USBName:F, idex:5, attachUSB_state:1
+[16:15:10]NULL
+[16:15:10]GetLastError
+[16:15:10]USBName:F, idex:5, attachUSB_state:1
+[16:15:11]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-04-15 16:24:42
+
+[16:24:42]GetLastError
+[16:24:42]USBName:F, idex:5, attachUSB_state:1
+[16:24:43]NULL
+[16:24:43]GetLastError
+[16:24:43]USBName:F, idex:5, attachUSB_state:1
+[16:24:44]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-04-15 17:30:32
+
+[17:30:32]GetLastError
+[17:30:32]USBName:F, idex:5, attachUSB_state:1
+[17:30:33]NULL
+[17:30:33]GetLastError
+[17:30:33]USBName:F, idex:5, attachUSB_state:1
+[17:30:34]NULL

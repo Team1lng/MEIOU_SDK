@@ -1,0 +1,14 @@
+
+
+=============Transc Information =============
+Print Time: 2025-01-07 11:21:54
+
+[11:21:54]GetLastError
+[11:21:54]USBName:F, idex:5, attachUSB_state:1
+[11:21:55]NULL
+[11:21:55]GetLastError
+[11:21:55]USBName:F, idex:5, attachUSB_state:1
+[11:21:56]NULL
+[11:21:56]GetLastError
+[11:21:56]USBName:F, idex:5, attachUSB_state:1
+[11:21:57]NULL

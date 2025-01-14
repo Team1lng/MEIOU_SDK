@@ -1,0 +1,23 @@
+# 芯片系列定义
+CHIP_SERIES         = AK39EV33X
+
+# 芯片类型定义(AK3916EV330, AK3916EV331, AK3918EV330, AK3918EV331, AK3919EV330, AK3919EV330L, AK3919EV331L)
+CHIP_TYPE           = AK3918EV330
+
+# WIFI类型配置(NO_WIFI, atbm6031, atbm6032, rtl8188ftv, rtl8189ftv, ssv6x5x)
+WIFI_TYPE    =rtl8188ftv
+
+# 内存大小（64M，128M）
+DRAM                = 64M
+
+# SENSOR类型配置
+SENSOR_TYPE         = 0
+
+# SCREEN类型配置(RGB, MIPI, NO_SCREEN)
+SCREEN_TYPE         = NO_SCREEN
+
+# SPI Flash bus width（AK3916EV33X: 4x, AK3918EV33X: 1x）
+SPI_BUS_WIDTH       = 1x
+
+# Flash类型配置(NOR, NAND)
+FLASH_TYPE          = NOR

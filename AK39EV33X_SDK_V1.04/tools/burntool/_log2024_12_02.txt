@@ -1,0 +1,24 @@
+
+
+=============Transc Information =============
+Print Time: 2024-12-02 15:07:39
+
+[15:07:39]GetLastError
+[15:07:39]USBName:E, idex:4, attachUSB_state:1
+[15:07:40]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-12-02 15:27:21
+
+[15:27:21]GetLastError
+[15:27:21]USBName:E, idex:4, attachUSB_state:1
+[15:27:22]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-12-02 15:49:28
+
+[15:49:28]GetLastError
+[15:49:28]USBName:E, idex:4, attachUSB_state:1
+[15:49:29]NULL

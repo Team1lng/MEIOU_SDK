@@ -1,0 +1,28 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2023-12-27 17:22:23
+
+ss g_udisk_burnnum: 0
+[17:22:23]work number = 1
+[17:22:23]burn_mode = 1, eMedium = 1
+[17:22:23]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[17:23:15]end work number = 0
+[17:23:15]++Burn success++
+[17:23:15]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-12-27 17:24:02
+
+ss g_udisk_burnnum: 0
+[17:24:02]work number = 1
+[17:24:02]burn_mode = 1, eMedium = 1
+[17:24:02]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[17:24:51]end work number = 0
+[17:24:51]++Burn success++
+[17:24:51]close file
+
+
+

@@ -1,0 +1,36 @@
+
+
+=============Transc Information =============
+Print Time: 2023-09-24 16:21:14
+
+[16:21:14]BT_DL_FILE_DOWNLOAD_FAIL fail
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue num_idex
+[16:21:14]BT_GetRamValue fail
+[16:21:14]memcmp fail
+
+
+=============Transc Information =============
+Print Time: 2023-09-24 16:21:54
+
+[16:21:54]BT_DL_FILE_DOWNLOAD_FAIL fail
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue num_idex
+[16:21:54]BT_GetRamValue fail
+[16:21:54]memcmp fail

@@ -1,0 +1,18 @@
+
+
+=============Transc Information =============
+Print Time: 2023-09-25 11:50:46
+
+[11:50:46]BT_DL_FILE_DOWNLOAD_FAIL fail
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue num_idex
+[11:50:46]BT_GetRamValue fail
+[11:50:46]memcmp fail

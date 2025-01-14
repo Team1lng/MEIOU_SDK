@@ -1,0 +1,56 @@
+
+
+=============Transc Information =============
+Print Time: 2023-11-18 09:15:02
+
+[09:15:02]GetLastError
+[09:15:02]USBName:G, idex:6, attachUSB_state:1
+[09:15:03]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-11-18 09:15:08
+
+[09:15:08]GetLastError
+[09:15:08]USBName:G, idex:6, attachUSB_state:1
+[09:15:09]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-11-18 09:15:20
+
+[09:15:20]GetLastError
+[09:15:20]USBName:G, idex:6, attachUSB_state:1
+[09:15:21]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-11-18 09:15:25
+
+[09:15:25]GetLastError
+[09:15:25]USBName:G, idex:6, attachUSB_state:1
+[09:15:26]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-11-18 09:15:38
+
+[09:15:38]GetLastError
+[09:15:38]USBName:G, idex:6, attachUSB_state:1
+[09:15:39]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-11-18 09:15:44
+
+[09:15:44]GetLastError
+[09:15:44]USBName:G, idex:6, attachUSB_state:1
+[09:15:45]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-11-18 09:20:29
+
+[09:20:29]GetLastError
+[09:20:29]USBName:G, idex:6, attachUSB_state:1
+[09:20:30]NULL

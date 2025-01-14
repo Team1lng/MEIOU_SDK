@@ -1,0 +1,44 @@
+
+
+=============Transc Information =============
+Print Time: 2024-01-02 10:59:16
+
+[10:59:16]GetLastError
+[10:59:16]USBName:H, idex:7, attachUSB_state:1
+[10:59:17]NULL
+[10:59:17]GetLastError
+[10:59:17]USBName:H, idex:7, attachUSB_state:1
+[10:59:18]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-01-02 11:12:13
+
+[11:12:13]GetLastError
+[11:12:13]USBName:H, idex:7, attachUSB_state:1
+[11:12:14]NULL
+[11:12:14]GetLastError
+[11:12:14]USBName:H, idex:7, attachUSB_state:1
+[11:12:15]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-01-02 11:23:38
+
+[11:23:38]GetLastError
+[11:23:38]USBName:H, idex:7, attachUSB_state:1
+[11:23:39]NULL
+[11:23:39]GetLastError
+[11:23:39]USBName:H, idex:7, attachUSB_state:1
+[11:23:40]NULL
+
+
+=============Transc Information =============
+Print Time: 2024-01-02 11:29:44
+
+[11:29:44]GetLastError
+[11:29:44]USBName:H, idex:7, attachUSB_state:1
+[11:29:45]NULL
+[11:29:45]GetLastError
+[11:29:45]USBName:H, idex:7, attachUSB_state:1
+[11:29:46]NULL

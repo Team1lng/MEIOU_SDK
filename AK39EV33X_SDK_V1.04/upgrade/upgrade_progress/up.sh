@@ -1,0 +1,1 @@
+arm-anykav500-linux-uclibcgnueabi-gcc upgrade.c -o ../rootfs/resource/usr/bin/upgrade

@@ -1,0 +1,176 @@
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 10:27:34
+
+ss g_udisk_burnnum: 0
+[10:27:34]work number = 1
+[10:27:34]burn_mode = 1, eMedium = 1
+[10:27:34]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[10:28:31]end work number = 0
+[10:28:31]++Burn success++
+[10:28:31]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 10:38:15
+
+ss g_udisk_burnnum: 0
+[10:38:15]work number = 1
+[10:38:15]burn_mode = 1, eMedium = 1
+[10:38:15]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[10:39:11]end work number = 0
+[10:39:11]++Burn success++
+[10:39:11]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 13:41:30
+
+ss g_udisk_burnnum: 0
+[13:41:30]work number = 1
+[13:41:30]burn_mode = 1, eMedium = 1
+[13:41:30]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[13:42:26]end work number = 0
+[13:42:26]++Burn success++
+[13:42:26]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 13:57:38
+
+ss g_udisk_burnnum: 0
+[13:57:38]work number = 1
+[13:57:38]burn_mode = 1, eMedium = 1
+[13:57:38]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[13:58:34]end work number = 0
+[13:58:34]++Burn success++
+[13:58:34]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 14:17:21
+
+ss g_udisk_burnnum: 0
+[14:17:21]work number = 1
+[14:17:21]burn_mode = 1, eMedium = 1
+[14:17:21]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[14:18:17]end work number = 0
+[14:18:17]++Burn success++
+[14:18:17]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 14:34:47
+
+ss g_udisk_burnnum: 0
+[14:34:47]work number = 1
+[14:34:47]burn_mode = 1, eMedium = 1
+[14:34:47]Burn_GetRegValue fail
+[14:34:47]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 14:35:57
+
+ss g_udisk_burnnum: 0
+[14:35:57]work number = 1
+[14:35:57]burn_mode = 1, eMedium = 1
+[14:35:57]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[14:36:53]end work number = 0
+[14:36:53]++Burn success++
+[14:36:53]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 15:28:18
+
+ss g_udisk_burnnum: 0
+[15:28:18]work number = 1
+[15:28:18]burn_mode = 1, eMedium = 1
+[15:28:18]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[15:29:19]end work number = 0
+[15:29:19]++Burn success++
+[15:29:19]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 15:36:12
+
+ss g_udisk_burnnum: 0
+[15:36:12]work number = 1
+[15:36:12]burn_mode = 1, eMedium = 1
+[15:36:13]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[15:36:13]download producer fail.
+[15:36:13]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 15:38:11
+
+ss g_udisk_burnnum: 0
+[15:38:11]work number = 1
+[15:38:11]burn_mode = 1, eMedium = 1
+[15:38:11]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[15:38:12]download producer fail.
+[15:38:12]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 15:38:28
+
+ss g_udisk_burnnum: 0
+[15:38:28]work number = 1
+[15:38:28]burn_mode = 1, eMedium = 1
+[15:38:28]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[15:38:28]download producer fail.
+[15:38:28]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 15:39:04
+
+ss g_udisk_burnnum: 0
+[15:39:04]work number = 1
+[15:39:04]burn_mode = 1, eMedium = 1
+[15:39:05]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[15:40:00]end work number = 0
+[15:40:00]++Burn success++
+[15:40:00]close file
+
+
+
+=============Burn Information For Channel[1]=============
+Print Time: 2023-9-1 15:43:26
+
+ss g_udisk_burnnum: 0
+[15:43:26]work number = 1
+[15:43:26]burn_mode = 1, eMedium = 1
+[15:43:26]++Start download producer++
+producer path: producer_39xx.bin, addr=80000000
+[15:44:24]end work number = 0
+[15:44:24]++Burn success++
+[15:44:24]close file
+
+
+

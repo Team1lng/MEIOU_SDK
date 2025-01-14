@@ -1,0 +1,17 @@
+
+
+=============Transc Information =============
+Print Time: 2023-09-22 08:15:35
+
+[08:15:35]CreateFile hHubDevice null 
+[08:16:18]GetLastError
+[08:16:18]USBName:E, idex:4, attachUSB_state:1
+[08:16:19]NULL
+
+
+=============Transc Information =============
+Print Time: 2023-09-22 08:17:51
+
+[08:17:51]GetLastError
+[08:17:51]USBName:E, idex:4, attachUSB_state:1
+[08:17:52]NULL
