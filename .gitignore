@@ -1,21 +1,28 @@
-# 屏蔽所有压缩包（不上传到 GitHub）
+# 屏蔽所有压缩包（SDK 常用）
+*.tar
+*.tar.gz
+*.tgz
 *.zip
 *.rar
 *.7z
-*.tar
-*.gz
 *.bz2
 *.xz
-*.tgz
-*.tbz2
-*.tar.gz
-*.tar.bz2
 
-# 屏蔽大日志/临时文件/编译产物
+# 屏蔽日志、临时文件
 *.log
 *.tmp
 *.swp
 *.o
 *.so
-*.elf
-*.bin
+*.ko
+*.img
+
+# 屏蔽编译输出
+out/
+build/
+obj/
+Debug/
+Release/
+
+# 屏蔽工具日志
+isptool/log/
