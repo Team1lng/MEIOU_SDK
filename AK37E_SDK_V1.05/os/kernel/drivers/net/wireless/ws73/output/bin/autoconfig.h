@@ -1,6 +1,6 @@
 #define WSCFG_USING_GCC 1
 #define WSCFG_CROSS_COMPILE "arm-anykav500-linux-uclibcgnueabi-"
-#define WSCFG_KERNEL_DIR "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/bd"
+#define WSCFG_KERNEL_DIR "/home/hlf/share/MEIOU/SDK/AK37E_SDK_V1.05/os/bd"
 #define WSCFG_EXTRA_CFLAGS ""
 #define WSCFG_EXTRA_PARAMS ""
 #define WSCFG_ARCH_ARM 1

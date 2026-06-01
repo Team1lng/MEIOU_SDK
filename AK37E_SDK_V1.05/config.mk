@@ -1,13 +1,13 @@
 # 芯片系列定义
 CHIP_SERIES         = AK37E
 
-# 芯片类型定义
-CHIP_TYPE           = AK3761E
+# 芯片类型定义 hlf: 3761 -> 3760
+CHIP_TYPE           = AK3760E
 
-# WIFI类型配置(NO_WIFI, atbm6031, atbm6032, rtl8188ftv, rtl8189ftv, ssv6x5x，hi3881,ws73v100)
-WIFI_TYPE    =ws73v100
+# WIFI类型配置(NO_WIFI, atbm6031, atbm6032, rtl8188ftv, rtl8189ftv, ssv6x5x，hi3881,ws73v100,rtl8731ftv)
+WIFI_TYPE    =hi3881
 
-# 内存大小（64M，128M）
+# 内存大小（64M，128M）hlf:128 -> 64
 DRAM                = 128M
 
 # SENSOR类型配置

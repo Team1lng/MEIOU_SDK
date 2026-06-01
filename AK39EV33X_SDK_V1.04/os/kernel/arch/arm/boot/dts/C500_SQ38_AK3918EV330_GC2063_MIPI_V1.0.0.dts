@@ -17,7 +17,7 @@
 /dts-v1/;
 #include "anycloud_ak39ev330.dtsi"
 #include "anycloud_ak39ev330_norflash.dtsi"
-
+//IRFD_PIN
 #define RFID_PIN 33 
 
 / {
@@ -132,6 +132,17 @@
         anyka,pull = <0x00000010>;
     };
 
+    sim_i2c_gpio:sim_i2c_gpio{
+        anyka,pins = <6 7>;
+        anyka,function = <1 1>;
+        anyka,pull = <0x00000010>;
+    };
+
+    RC5222_gpio:RC5222_gpio{
+        anyka,pins = <23>;
+        anyka,function = <1>;
+        anyka,pull = <0x00000010>;
+    };
 };
 
 &rfid_control{
@@ -431,3 +442,21 @@
     pinctrl-0 = <&_74hc595d>;
     status = "okay";
  };
+
+&sim_i2c{
+gpio_scl = <&gpio 7 1>;
+gpio_sda = <&gpio 6 1>;
+pinctrl-names ="default";
+pinctrl-0 = <&sim_i2c_gpio>;
+status = "okay";
+};
+
+&RFID_RC522{
+    #address-cells = <1>;
+    #size-cells = <0>;
+    reg = <0x50>;
+    gpio_rst = <&gpio 23 1>;
+    pinctrl-names ="default";
+    pinctrl-0 = <&RC5222_gpio>;
+    status = "disable";
+};

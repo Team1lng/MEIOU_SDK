@@ -1,0 +1,1 @@
+cmd_fs/kernfs/built-in.o :=  /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/../compilat_tool/arm-anykav500-linux-uclibcgnueabi/bin/arm-anykav500-linux-uclibcgnueabi-ld -EL    -r -o fs/kernfs/built-in.o fs/kernfs/mount.o fs/kernfs/inode.o fs/kernfs/dir.o fs/kernfs/file.o fs/kernfs/symlink.o 

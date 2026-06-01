@@ -1,0 +1,1 @@
+cmd_sound/built-in.o :=  rm -f sound/built-in.o; /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/../compilat_tool/arm-anykav500-linux-uclibcgnueabi/bin/arm-anykav500-linux-uclibcgnueabi-ar rcsD sound/built-in.o

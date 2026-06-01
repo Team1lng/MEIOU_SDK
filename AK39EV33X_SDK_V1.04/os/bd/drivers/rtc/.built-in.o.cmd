@@ -1,0 +1,1 @@
+cmd_drivers/rtc/built-in.o :=  /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/../compilat_tool/arm-anykav500-linux-uclibcgnueabi/bin/arm-anykav500-linux-uclibcgnueabi-ld -EL    -r -o drivers/rtc/built-in.o drivers/rtc/rtc-lib.o drivers/rtc/systohc.o drivers/rtc/rtc-core.o 

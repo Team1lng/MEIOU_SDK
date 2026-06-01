@@ -46,6 +46,7 @@
 /* for proc interface*/
 #include <linux/proc_fs.h>
 #include <linux/seq_file.h>
+#include <linux/types.h>
 
 #define DRV_NAME "AK_MAC"
 #define MACNAME "ak_mac"
@@ -84,6 +85,9 @@ static struct timer_list eth1_timer_cable_unplug;
 
 static struct proc_dir_entry *eth0_proc;
 static struct proc_dir_entry *eth1_proc;
+
+static int eth0_link_level = 0;
+static int eth1_link_level = 0;
 
 static int num_heaps = 1;
 
@@ -5096,6 +5100,13 @@ static void ak_eth0_timer_cable_unplug_proc(u32 notused)
         add_timer(&eth0_timer_cable_unplug);
         netif_carrier_on(priv->netdev); // cdh:add date 2015.8.29
     }
+    eth0_link_level = 0;
+    for (status = 0; status < 100; status++)
+    {
+        ak_gmac_read_phy_ext_reg((u32 *)gmacdev->MacBase, gmacdev->PhyBase, 0x1005, &data);
+        eth0_link_level += data;
+    }
+    eth0_link_level /= 100;
 }
 
 static void ak_eth1_timer_cable_unplug_proc(u32 notused)
@@ -5139,6 +5150,13 @@ static void ak_eth1_timer_cable_unplug_proc(u32 notused)
         add_timer(&eth1_timer_cable_unplug);
         netif_carrier_on(priv->netdev); // cdh:add date 2015.8.29
     }
+    eth1_link_level = 0;
+    for (status = 0; status < 100; status++)
+    {
+        ak_gmac_read_phy_ext_reg((u32 *)gmacdev->MacBase, gmacdev->PhyBase, 0x1005, &data);
+        eth1_link_level += data;
+    }
+    eth1_link_level /= 100;
 }
 
 static void user_timer0_proc(u32 notused)
@@ -5971,7 +5989,8 @@ static int eth0_proc_show(struct seq_file *m, void *v)
                    "phy_onboard: %s\n"
                    "link_state: %s\n"
                    "duplex_mode: %s\n"
-                   "speed: %s\n",
+                   "speed: %s\n"
+                   "quality: %d\n",
                    eth0_proc_info.mac_name,
                    eth0_proc_info.mac_addr,
                    eth0_proc_info.phy_id[0],
@@ -5979,7 +5998,9 @@ static int eth0_proc_show(struct seq_file *m, void *v)
                    (eth0_proc_info.phy_onboard == 1) ? "mounted" : "unmount",
                    (eth0_proc_info.link_state == 1) ? "link_up" : "link_down",
                    (eth0_proc_info.duplex_mode == 2) ? "duplex" : "simplex",
-                   (eth0_proc_info.speed == 2) ? "100M" : "10M");
+                   (eth0_proc_info.speed == 2) ? "100M" : "10M",
+                   eth0_link_level
+        );
     }
     return 0;
 }
@@ -5999,7 +6020,8 @@ static int eth1_proc_show(struct seq_file *m, void *v)
                    "phy_onboard: %s\n"
                    "link_state: %s\n"
                    "duplex_mode: %s\n"
-                   "speed: %s\n",
+                   "speed: %s\n"
+                   "quality: %d\n",
                    eth1_proc_info.mac_name,
                    eth1_proc_info.mac_addr,
                    eth1_proc_info.phy_id[0],
@@ -6007,7 +6029,9 @@ static int eth1_proc_show(struct seq_file *m, void *v)
                    (eth1_proc_info.phy_onboard == 1) ? "mounted" : "unmount",
                    (eth1_proc_info.link_state == 1) ? "link_up" : "link_down",
                    (eth1_proc_info.duplex_mode == 2) ? "duplex" : "simplex",
-                   (eth1_proc_info.speed == 2) ? "100M" : "10M");
+                   (eth1_proc_info.speed == 2) ? "100M" : "10M",
+                   eth1_link_level
+                );
     }
     return 0;
 }

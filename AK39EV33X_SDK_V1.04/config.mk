@@ -5,7 +5,7 @@ CHIP_SERIES         = AK39EV33X
 CHIP_TYPE           = AK3918EV330
 
 # WIFI类型配置(NO_WIFI, atbm6031, atbm6032, rtl8188ftv, rtl8189ftv, ssv6x5x)
-WIFI_TYPE    =rtl8188ftv
+WIFI_TYPE    =NO_WIFI
 
 # 内存大小（64M，128M）
 DRAM                = 64M

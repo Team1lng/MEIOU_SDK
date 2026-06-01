@@ -1,0 +1,2 @@
+0x00000000	I2C_Read	/home/share/two_wire_project/Bcom/SDK/AK39EV33X_SDK_V1.04/os/driver_src/simulate_i2cdrv/sim_idrv	EXPORT_SYMBOL_GPL
+0x00000000	I2C_Write	/home/share/two_wire_project/Bcom/SDK/AK39EV33X_SDK_V1.04/os/driver_src/simulate_i2cdrv/sim_idrv	EXPORT_SYMBOL_GPL

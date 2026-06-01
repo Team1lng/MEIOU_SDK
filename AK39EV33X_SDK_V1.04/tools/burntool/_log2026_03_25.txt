@@ -1,0 +1,17 @@
+
+
+=============Transc Information =============
+Print Time: 2026-03-25 11:15:40
+
+[11:15:40]GetLastError
+[11:15:40]USBName:E, idex:4, attachUSB_state:1
+[11:15:41]NULL
+[11:15:41]GetLastError
+[11:15:41]USBName:E, idex:4, attachUSB_state:1
+[11:15:42]NULL
+
+
+=============Transc Information =============
+Print Time: 2026-03-25 14:20:34
+
+[14:20:34]CreateFile hHubDevice null 

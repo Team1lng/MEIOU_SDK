@@ -1,0 +1,4 @@
+relocate.o: relocate.S \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/linkage.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/asm/linkage.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/config.h

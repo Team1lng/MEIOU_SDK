@@ -1,1 +1,1 @@
-cmd_crypto/cts.ko := arm-anykav500-linux-uclibcgnueabi-ld -EL -r  -T /home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/scripts/module-common.lds --build-id  -o crypto/cts.ko crypto/cts.o crypto/cts.mod.o
+cmd_crypto/cts.ko := arm-anykav500-linux-uclibcgnueabi-ld -EL -r  -T /home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/scripts/module-common.lds --build-id  -o crypto/cts.ko crypto/cts.o crypto/cts.mod.o

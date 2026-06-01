@@ -70,12 +70,13 @@ insmod /usr/modules/ak_mci.ko
 insmod /usr/modules/ak_fb.ko
 insmod /usr/modules/ak_gui.ko
 lcd_panel=$(cat /sys/module/ak_fb/parameters/panel_compatible 2>/dev/null)
+echo "$lcd_panel"
 if [ "$lcd_panel" = "adt,adt07029bm30-10_IPS" ]; then
-    echo "lcd_panel节点屏参为adt,adt07029bm30-10_IPS,使用gt911模块!!!!!"
-	insmod /usr/modules/goodix.ko 2>/dev/null
+    # echo "lcd_panel节点屏参为adt,adt07029bm30-10_IPS,使用gt911模块!!!!!"
+	# insmod /usr/modules/goodix.ko 2>/dev/null
 
-	# echo "gslX680节点状态为okay,插入gslX680.ko模块!!!!!"
-	# insmod /usr/modules/ts_gsl.ko 2>/dev/null
+	echo "gslX680节点状态为okay,插入gslX680.ko模块!!!!!"
+	insmod /usr/modules/ts_gsl.ko 2>/dev/null
 else
 	# 检查i2c节点子节点ts_ft5446u的状态
 	ft5446u=$(cat /sys/firmware/devicetree/base/soc/i2c2@201c0000/touch-screen@38/status 2>/dev/null)
@@ -104,19 +105,50 @@ fi
 insmod /usr/modules/ak_eth.ko yt8510_rate_model=0x01
 ifconfig eth0 up
 if test ! -f "/etc/config/mac.txt" ; then
-    cat /sys/class/net/eth0/address > /etc/config/mac.txt
+cat /sys/class/net/eth0/address > /etc/config/mac.txt
 else
-	cat /etc/config/mac.txt | xargs -i /sbin/ifconfig eth0 hw ether {}
+cat /etc/config/mac.txt | xargs -i /sbin/ifconfig eth0 hw ether {}
 fi
 
 # modprobe cfg80211
 echo 26 > /sys/class/gpio/export
 status=$(cat /sys/class/gpio/gpio26/value)
+# if [ "$status" = "1" ]; then
+#     echo "检测非SE版本,插入WIFI、USB模块"
+# 	modprobe cfg80211.ko
+	
+# 	modprobe usb-common
+# 	modprobe usbcore
+# 	insmod /usr/modules/ak_hcd.ko
+# 	insmod /usr/modules/mii.ko
+# 	
+# 	insmod /usr/modules/cdc_ether.ko
+
+# 	if test  -f "/usr/modules/wifi_soc.ko" ; then
+# 		# wifi_driver.sh sta &
+# 		insmod /usr/modules/plat_soc.ko
+# 		insmod /usr/modules/wifi_soc.ko
+# 	else
+# 		echo 83 > /sys/class/gpio/export
+# 		echo out > sys/class/gpio/gpio83/direction
+# 		echo 0 > sys/class/gpio/gpio83/value
+# 		if [ "$ft5446u" = "okay" ]; then
+# 			 insmod /usr/modules/rtl8731ftv.ko
+# 			# insmod /usr/modules/hi3881.ko
+# 		else
+# 			insmod /usr/modules/rtl8731ftv.ko
+# 			# insmod /usr/modules/hi3881.ko
+# 		fi
+# 	fi
+
+ # 插入3881wifi模块
 if [ "$status" = "1" ]; then
     echo "检测非SE版本,插入WIFI、USB模块"
 	modprobe cfg80211.ko
 	if test  -f "/usr/modules/wifi_soc.ko" ; then
-		wifi_driver.sh sta
+		# wifi_driver.sh sta &
+		insmod /usr/modules/plat_soc.ko
+		insmod /usr/modules/wifi_soc.ko
 	else
 		if [ "$ft5446u" = "okay" ]; then
 			insmod /usr/modules/hi3881.ko
@@ -175,7 +207,12 @@ export TSLIB_FBDEVICE=/dev/fb0
 #/usr/sbin/service.sh start &
 
 
-/usr/sbin/screen.sh
+# /usr/sbin/screen.sh
 
-cp /etc/config/app.sh /tmp
-/tmp/app.sh &
+if [ ! -e /etc/config/DisableApp ]; then
+	echo "DisableApp file no exists, not start app.sh"
+
+
+	cp /etc/config/app.sh /tmp
+	/tmp/app.sh &
+fi

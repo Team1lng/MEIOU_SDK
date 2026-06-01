@@ -1,0 +1,21 @@
+# 屏蔽所有压缩包（不上传到 GitHub）
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bz2
+*.xz
+*.tgz
+*.tbz2
+*.tar.gz
+*.tar.bz2
+
+# 屏蔽大日志/临时文件/编译产物
+*.log
+*.tmp
+*.swp
+*.o
+*.so
+*.elf
+*.bin

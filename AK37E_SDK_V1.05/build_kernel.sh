@@ -10,8 +10,9 @@
 
 get_toolchain()
 {
-	CURR_PATH=$(pwd)/..
-	CROSS_COMPILE=`awk -F= '/^CROSS_COMPILE/{gsub(" ","",$2); printf $2}' ../rules.mk`
+	CURR_PATH=$(pwd)
+	CROSS_COMPILE=`awk -F= '/^CROSS_COMPILE/{gsub(" ","",$2); printf $2}' ./rules.mk`
+    echo "CROSS_COMPILE : $CROSS_COMPILE"
 	CROSS_COMPILE=$CURR_PATH/$CROSS_COMPILE
 	echo "CROSS_COMPILE : $CROSS_COMPILE"
 }
@@ -30,14 +31,14 @@ fi
 
 
 echo " ---------- build kenel---------- "
-cd   ./os/kernel/
-# make  mrproper
-# make O=../bd mrproper
-make O=../bd anycloud_ak37e_mini_defconfig CROSS_COMPILE=$CROSS_COMPILE
-#make O=../bd menuconfig
-make O=../bd -j8
-make O=../bd dtbs modules uImage -j8 CROSS_COMPILE=$CROSS_COMPILE
-cd ../../
+# cd   ./os/kernel/
+# # make  mrproper
+# # make O=../bd mrproper
+# make O=../bd anycloud_ak37e_mini_defconfig CROSS_COMPILE=$CROSS_COMPILE
+# #make O=../bd menuconfig
+# make O=../bd -j8
+# make O=../bd dtbs modules uImage -j8 CROSS_COMPILE=$CROSS_COMPILE
+# cd ../../
 
 echo " ---------- build image ---------- "
 

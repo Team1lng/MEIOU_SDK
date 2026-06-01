@@ -154,11 +154,11 @@
                             XGPIO_073_FUNC_SD0_CLK
                             XGPIO_076_FUNC_SD0_D1
                             XGPIO_077_FUNC_SD0_D0>;
-     anyka,pull = <0x00010310 0x00010310 0x00010310 0x00010301 0x00010310 0x00010310>;
+    //  anyka,pull = <0x00010310 0x00010310 0x00010310 0x00010301 0x00010310 0x00010310>;
     // anyka,pull = <0x1010010 0x1010010 0x1010010 0x1010000 0x1010010 0x1010010>;
      //anyka,pull = <0x00010010 0x00010010 0x00010010 0x00010010 0x00010010 0x00010010>;
 
-        //anyka,pull = <0x1010310>;
+        anyka,pull = <0x1010310>;
         //anyka,pull = <0x01010310 0x01010310 0x01010310 0x01010300 0x01010310 0x01010310>;
         //anyka,pull = <0x1010300 0x01010300 0x01010300 0x01010300 0x01010300 0x01010300>;
     };
@@ -299,21 +299,21 @@
     status = "okay";
     #address-cells = <1>;
     #size-cells = <0>;
-    touch-screen@48 {
-            compatible = "goodix,gt911";
-            reg = <0x14>;
-            /* RGB touch-pane irq and reset gpio setting */
-            pinctrl-names = "default";
-            pinctrl-0 = <&goodx9xx_pins>;
-            irq-gpios = <&gpio 45 1>;
-            reset-gpios = <&gpio 44 1>;
-            TP_MAX_X = <1024>;
-            TP_MAX_Y = <600>;
-            interrupt-parent = <&gpio>;
-            interrupts = <45 1>;
-            interrupts-names = "irq-gpios";
-        status = "okay";
-    };
+    // touch-screen@48 {
+    //         compatible = "goodix,gt911";
+    //         reg = <0x14>;
+    //         /* RGB touch-pane irq and reset gpio setting */
+    //         pinctrl-names = "default";
+    //         pinctrl-0 = <&goodx9xx_pins>;
+    //         irq-gpios = <&gpio 45 1>;
+    //         reset-gpios = <&gpio 44 1>;
+    //         TP_MAX_X = <1024>;
+    //         TP_MAX_Y = <600>;
+    //         interrupt-parent = <&gpio>;
+    //         interrupts = <45 1>;
+    //         interrupts-names = "irq-gpios";
+    //     status = "okay";
+    // };
 
      touch-screen@40 {
         compatible = "anyka,ak37e-i2c-touchscreen-gslX680";

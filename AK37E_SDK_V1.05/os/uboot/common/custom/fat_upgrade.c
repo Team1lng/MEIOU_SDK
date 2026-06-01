@@ -184,7 +184,7 @@ static int upgrade_image_base_offset(const char *sour)
     return base_offset;
 }
 
-static int upgrade_env_img_pares(const char *sour)
+static int upgrade_env_img_parse(const char *sour)
 {
     int i;
     const char *p = NULL;
@@ -248,7 +248,7 @@ ENV_PARES:
     return 1;
 }
 
-static int upgrade_img_head_pares(const char *sour)
+static int upgrade_img_head_parse(const char *sour)
 {
     char buffer[1024] = {0};
     memcpy(buffer, sour, sizeof(buffer) - 1);
@@ -257,7 +257,7 @@ static int upgrade_img_head_pares(const char *sour)
 
     upgrade_image_base_offset(buffer);
 
-    upgrade_env_img_pares(buffer);
+    upgrade_env_img_parse(buffer);
     return 0;
 }
 
@@ -336,7 +336,7 @@ static int do_fat_upgrade(cmd_tbl_t *cmdtp, int flag, int argc, char *const argv
 
     if (upgrade_version_check(upgrade.buffer))
     {
-        upgrade_img_head_pares(upgrade.buffer);
+        upgrade_img_head_parse(upgrade.buffer);
 
         update_flash_partition();
 

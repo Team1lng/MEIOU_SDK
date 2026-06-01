@@ -1,0 +1,1 @@
+cmd_drivers/pinctrl/nomadik/built-in.o :=  rm -f drivers/pinctrl/nomadik/built-in.o; /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/../compilat_tool/arm-anykav500-linux-uclibcgnueabi/bin/arm-anykav500-linux-uclibcgnueabi-ar rcsD drivers/pinctrl/nomadik/built-in.o

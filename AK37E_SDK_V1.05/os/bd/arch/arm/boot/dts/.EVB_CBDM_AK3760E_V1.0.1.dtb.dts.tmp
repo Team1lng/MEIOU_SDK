@@ -1,18 +1,18 @@
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
 # 1 "<built-in>"
-# 1 "<命令行>"
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
-# 17 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 1 "<command-line>"
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 17 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
 /dts-v1/;
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e.dtsi" 1
-# 18 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e.dtsi"
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi" 1
-# 16 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi"
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/include/dt-bindings/gpio/gpio.h" 1
-# 17 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi" 2
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/include/dt-bindings/clock/ak37e-clock.h" 1
-# 18 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi" 2
-# 50 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi"
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e.dtsi" 1
+# 18 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e.dtsi"
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi" 1
+# 16 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi"
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/include/dt-bindings/gpio/gpio.h" 1
+# 17 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi" 2
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/include/dt-bindings/clock/ak37e-clock.h" 1
+# 18 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi" 2
+# 50 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi"
 / {
     #address-cells = <1>;
     #size-cells = <1>;
@@ -619,21 +619,21 @@
 
         uv_det_pd:uv_det_pd {
              compatible = "anyka,ak37e-uv_det_pd";
-# 670 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi"
+# 670 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_common.dtsi"
              enable = <1>;
              threshold = <2>;
              status = "okay";
          };
     };
 };
-# 19 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e.dtsi" 2
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi" 1
-# 25 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi"
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/include/dt-bindings/pinctrl/ak_37e_pinctrl.h" 1
-# 26 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi" 2
+# 19 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e.dtsi" 2
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi" 1
+# 25 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi"
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/include/dt-bindings/pinctrl/ak_37e_pinctrl.h" 1
+# 26 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi" 2
 
 &gpio {
-# 44 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi"
+# 44 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi"
     uart0_pins: uart0_pins {
         anyka,pins = <22 23>;
         anyka,function = <1 1>;
@@ -821,7 +821,7 @@
                     >;
         anyka,pull = <0x00000000>;
     };
-# 277 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi"
+# 277 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e_pinctrl.dtsi"
     spi1_pins: spi1_pins {
         anyka,pins = <16
                         17
@@ -862,7 +862,7 @@
         anyka,pull = <0x00000000>;
     };
 };
-# 20 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e.dtsi" 2
+# 20 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_ak37e.dtsi" 2
 
 
 
@@ -909,8 +909,8 @@
             compatible = "shared-dma-pool";
             linux,cma-default;
             reusable;
-            size = <0x1000000>;
-            reg = <0x83000000 0x1000000>;
+            size = <0x100000>;
+            reg = <0x83000000 0x100000>;
             status = "okay";
         };
 
@@ -918,8 +918,8 @@
 
 
 
-            size = <0x2800000>;
-            reg = <0x81400000 0x2800000>;
+            size = <0x2A00000>;
+            reg = <0x81400000 0x2A00000>;
             status = "okay";
         };
     };
@@ -938,15 +938,15 @@
 
             ion-type = <1>;
             base-address = <0x81400000>;
-            size = <0x2800000>;
+            size = <0x2A00000>;
             align = <0x4>;
             status = "okay";
         };
     };
 };
-# 19 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts" 2
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi" 1
-# 17 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 19 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts" 2
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi" 1
+# 17 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
 &spif0 {
 
     at25fs010: spi-norflash@0 {
@@ -959,7 +959,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x8000>;
         norflash-n-sectors = <4>;
-# 43 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 43 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -990,7 +990,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <8>;
-# 87 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 87 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1022,7 +1022,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <8>;
-# 132 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 132 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1046,7 +1046,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 169 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 169 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>, <0x31>;
@@ -1070,7 +1070,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <8>;
-# 206 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 206 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1094,7 +1094,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <16>;
-# 243 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 243 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>, <0x31>;
@@ -1118,7 +1118,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <32>;
-# 281 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 281 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1142,7 +1142,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <64>;
-# 318 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 318 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1166,7 +1166,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <64>;
-# 355 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 355 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1020>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1195,7 +1195,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 397 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 397 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1020>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1224,7 +1224,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 438 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 438 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1450>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1252,7 +1252,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 479 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 479 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1020>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1281,7 +1281,7 @@
         norflash-ext-id = <0x4d00>;
         norflash-sector-size = <0x40000>;
         norflash-n-sectors = <64>;
-# 521 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 521 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1308,7 +1308,7 @@
         norflash-ext-id = <0x4d01>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 561 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 561 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1335,7 +1335,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <8>;
-# 601 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 601 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1363,7 +1363,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <16>;
-# 642 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 642 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1391,7 +1391,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <32>;
-# 684 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 684 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1419,7 +1419,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <64>;
-# 725 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 725 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1447,7 +1447,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <1>;
-# 766 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 766 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1474,7 +1474,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <2>;
-# 807 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 807 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1501,7 +1501,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <4>;
-# 848 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 848 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1527,7 +1527,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <8>;
-# 888 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 888 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1554,7 +1554,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x8000>;
         norflash-n-sectors = <2>;
-# 928 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 928 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1580,7 +1580,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x8000>;
         norflash-n-sectors = <4>;
-# 968 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 968 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1606,7 +1606,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <4>;
-# 1007 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1007 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1633,7 +1633,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <8>;
-# 1047 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1047 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1660,7 +1660,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <16>;
-# 1087 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1087 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1687,7 +1687,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <32>;
-# 1127 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1127 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1714,7 +1714,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <64>;
-# 1167 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1167 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1741,7 +1741,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 1207 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1207 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1768,7 +1768,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x40000>;
         norflash-n-sectors = <64>;
-# 1247 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1247 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1795,7 +1795,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <2>;
-# 1287 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1287 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
 
@@ -1819,7 +1819,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <16>;
-# 1324 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1324 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
 
@@ -1843,7 +1843,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <32>;
-# 1363 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1363 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
 
@@ -1867,7 +1867,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <16>;
-# 1400 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1400 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1895,7 +1895,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <32>;
-# 1441 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1441 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1922,7 +1922,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <2>;
-# 1481 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1481 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1950,7 +1950,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <4>;
-# 1522 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1522 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -1978,7 +1978,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <8>;
-# 1563 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1563 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -2006,7 +2006,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <16>;
-# 1604 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1604 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -2034,7 +2034,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <32>;
-# 1645 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1645 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -2062,7 +2062,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <64>;
-# 1686 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1686 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -2090,7 +2090,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 1727 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1727 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x1000>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -2118,7 +2118,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x8000>;
         norflash-n-sectors = <128>;
-# 1768 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1768 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18A8>;
   rd_status_cmd = <0x05>, <0x35>;
   wr_status_cmd = <0x01>;
@@ -2148,7 +2148,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 1811 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1811 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18A8>;
   rd_status_cmd = <0x05>, <0x35>;
   wr_status_cmd = <0x01>;
@@ -2179,7 +2179,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 1855 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1855 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18A8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>, <0x11>;
@@ -2212,7 +2212,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 1902 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1902 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>;
@@ -2246,7 +2246,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 1950 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1950 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>, <0x11>;
@@ -2280,7 +2280,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 1998 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 1998 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x58F8>;
   rd_status_cmd = <0x05>, <0x09>, <0x95>;
   wr_status_cmd = <0x01>;
@@ -2310,7 +2310,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 2042 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2042 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x58F8>;
   rd_status_cmd = <0x05>, <0x09>, <0x95>;
   wr_status_cmd = <0x01>;
@@ -2340,7 +2340,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 2087 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2087 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x58F8>;
   rd_status_cmd = <0x05>, <0x09>, <0x95>;
   wr_status_cmd = <0x01>;
@@ -2369,7 +2369,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 2130 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2130 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>, <0x11>;
@@ -2404,7 +2404,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 2179 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2179 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>, <0x11>;
@@ -2439,7 +2439,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 2228 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2228 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>, <0x11>;
@@ -2472,7 +2472,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 2275 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2275 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>, <0x11>;
@@ -2502,7 +2502,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x8000>;
         norflash-n-sectors = <128>;
-# 2319 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2319 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>, <0x11>;
@@ -2535,7 +2535,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 2366 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2366 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -2564,7 +2564,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 2409 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2409 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>, <0x11>;
@@ -2597,7 +2597,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 2457 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2457 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
   rd_status_cmd = <0x05>, <0x35>, <0x15>;
   wr_status_cmd = <0x01>, <0x31>, <0x11>;
@@ -2630,7 +2630,7 @@
   norflash-ext-id = <0>;
   norflash-sector-size = <0x10000>;
   norflash-n-sectors = <128>;
-# 2505 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2505 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
   norflash-flags = <0x18F0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -2659,7 +2659,7 @@
   norflash-ext-id = <0>;
   norflash-sector-size = <0x10000>;
   norflash-n-sectors = <256>;
-# 2549 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2549 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
   norflash-flags = <0x18F0>;
   rd_status_cmd = <0x05>;
   wr_status_cmd = <0x01>;
@@ -2688,7 +2688,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <128>;
-# 2592 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2592 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
         rd_status_cmd = <0x05>, <0x35>;
         wr_status_cmd = <0x01>;
@@ -2720,7 +2720,7 @@
         norflash-ext-id = <0>;
         norflash-sector-size = <0x10000>;
         norflash-n-sectors = <256>;
-# 2639 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
+# 2639 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_norflash.dtsi"
         norflash-flags = <0x18F8>;
         rd_status_cmd = <0x05>, <0x35>;
         wr_status_cmd = <0x01>;
@@ -2804,9 +2804,9 @@
         status = "disable";
     };
 };
-# 20 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts" 2
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi" 1
-# 17 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 20 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts" 2
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi" 1
+# 17 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
 &spif1 {
  GD5F1GQ5UEY1G: spi-nandflash@0 {
   compatible = "GD,GD5F1GQ5UEY1G";
@@ -2840,7 +2840,7 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 58 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 58 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x01000000>;
 
   status = "disable";
@@ -2879,7 +2879,7 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 104 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 104 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x01000000>;
 
   status = "disable";
@@ -2918,7 +2918,7 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 150 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 150 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x01000000>;
 
   status = "disable";
@@ -2957,7 +2957,7 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 196 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 196 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x01000000>;
 
   status = "disable";
@@ -2996,7 +2996,7 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 242 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 242 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x01000000>;
 
   status = "disable";
@@ -3035,7 +3035,7 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 288 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 288 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x01000000>;
 
   status = "disable";
@@ -3074,7 +3074,7 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 334 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 334 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x00008000>;
 
   status = "disable";
@@ -3113,7 +3113,7 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 380 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 380 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x00000000>;
 
   status = "disable";
@@ -3151,7 +3151,7 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 425 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 425 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x00008000>;
 
   status = "disable";
@@ -3189,16 +3189,16 @@
 
   nandflash-badflag_offs = <0>;
   nandflash-badflag_len = <1>;
-# 470 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
+# 470 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_nandflash.dtsi"
   nandflash-badflag_option = <0x00000000>;
 
   status = "disable";
  };
 
 };
-# 21 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts" 2
-# 1 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi" 1
-# 19 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
+# 21 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts" 2
+# 1 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi" 1
+# 19 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
 &lcdc {
     lcd-alarm-empty = <128>;
     lcd-alarm-full = <510>;
@@ -3264,7 +3264,7 @@
 
         status = "disable";
     };
-# 357 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
+# 357 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
     sat101at40: lcd-panel@3 {
         compatible = "sat,sat101at40";
         panel-if = <1>;
@@ -3527,7 +3527,7 @@
 
         status = "disable";
     };
-# 738 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
+# 738 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
     ili9342c: lcd-panel@5 {
         compatible = "mpu,ili9342c";
         panel-if = <2>;
@@ -3604,7 +3604,7 @@
 
       status = "disable";
     };
-# 1244 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
+# 1244 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
  MIPI_8INCH_IPS_1024x600: lcd-panel@14{
             compatible = "adt,adt07029bm30-08_MIPI_8";
             panel-if = <1>;
@@ -3739,69 +3739,68 @@
     };
 
  adt07029bm30_7_TN: lcd-panel@15{
-            compatible = "adt,adt07029bm30-08_7_TN";
-            panel-if = <1>;
-            panel-rgb-seq = <1>;
-            panel-width = <1024>;
-            panel-height = <600>;
-            panel-pclk-div = <8>;
-            panel-dsi-num-lane = <3>;
+        compatible = "adt,adt07029bm30-08_7_2IC_IPS";
+        panel-if = <1>;
+        panel-rgb-seq = <1>;
+        panel-width = <1024>;
+        panel-height = <600>;
+        panel-pclk-div = <9>;
+        panel-dsi-num-lane = <3>;
 
-            panel-dsi-txd0 = <0>;
-            panel-dsi-txd1 = <1>;
-            panel-dsi-txd2 = <4>;
-            panel-dsi-txd3 = <2>;
-            panel-dsi-txd4 = <3>;
-            panel-dsi-noncontinuous-clk = <0>;
-            panel-dsi-t-pre = <1>;
-            panel-dsi-t-post = <1>;
-            panel-dsi-tx-gap = <1>;
-            panel-dsi-autoinsert-eotp = <0>;
-            panel-dsi-htx-to-count = <0xFFFFFF>;
-            panel-dsi-lrx-to-count = <0xFFFFFF>;
-            panel-dsi-bta-to-count = <0xFFFFFF>;
-            panel-dsi-t-wakeup = <0xc8>;
-            panel-dsi-pix-fifo-send-level = <512>;
+        panel-dsi-txd0 = <0>;
+        panel-dsi-txd1 = <1>;
+        panel-dsi-txd2 = <4>;
+        panel-dsi-txd3 = <2>;
+        panel-dsi-txd4 = <3>;
+        panel-dsi-noncontinuous-clk = <0>;
+        panel-dsi-t-pre = <1>;
+        panel-dsi-t-post = <1>;
+        panel-dsi-tx-gap = <1>;
+        panel-dsi-autoinsert-eotp = <0>;
+        panel-dsi-htx-to-count = <0xFFFFFF>;
+        panel-dsi-lrx-to-count = <0xFFFFFF>;
+        panel-dsi-bta-to-count = <0xFFFFFF>;
+        panel-dsi-t-wakeup = <0xc8>;
+        panel-dsi-pix-fifo-send-level = <512>;
 
-            panel-dsi-if-color-coding = <0x05>;
+        panel-dsi-if-color-coding = <0x05>;
 
-            panel-dsi-pix-format = <0x03>;
-            panel-dsi-vsync-pol = <0>;
-            panel-dsi-hsync-pol = <0>;
+        panel-dsi-pix-format = <0x03>;
+        panel-dsi-vsync-pol = <0>;
+        panel-dsi-hsync-pol = <0>;
 
 
 
-            panel-dsi-video-mode = <2>;
-            panel-dsi-hfp = <40>;
-            panel-dsi-hbp = <20>;
-            panel-dsi-hsa = <20>;
-            panel-dsi-mult-pkts-en = <0>;
-            panel-dsi-vbp = <8>;
-            panel-dsi-vfp = <8>;
-            panel-dsi-vsa = <4>;
+        panel-dsi-video-mode = <0>;
+        panel-dsi-hfp = <160>;
+        panel-dsi-hbp = <160>;
+        panel-dsi-hsa = <10>;
+        panel-dsi-mult-pkts-en = <0>;
+        panel-dsi-vbp = <23>;
+        panel-dsi-vfp = <12>;
+        panel-dsi-vsa = <1>;
 
-            panel-dsi-bllp-mode = <1>;
-            panel-dsi-use-null-pkt-bllp = <0>;
-            panel-dsi-vc = <0x00>;
-            panel-dsi-cmd-type = <0x0>;
-            panel-dsi-clk = <600>;
+        panel-dsi-bllp-mode = <1>;
+        panel-dsi-use-null-pkt-bllp = <0>;
+        panel-dsi-vc = <0x00>;
+        panel-dsi-cmd-type = <0x0>;
+        panel-dsi-clk = <320>;
 
-            panel-init-list-count = <50>;
-            panel-init-list-line = <10>;
-            panel-init-list =
-                            < 0x00 0x15 0x00 0x01 0xFFF
-                              0x1E 0x15 0x00 0x00 0xFFF
-                              0x00 0x15 0x8B 0x80 0xFFF
-                              0x00 0x15 0x8B 0x80 0xFFF
-                              0x00 0x15 0xFF 0x81 0xFFF
-                              0x00 0x15 0x3C 0x82 0xFFF
-                              0x00 0x15 0xFF 0x83 0xFFF
-                              0x00 0x15 0xCA 0x84 0xFFF
-                              0x00 0x15 0xAF 0x85 0xFFF
-                              0x00 0x15 0xB5 0x86 0xFFF>;
+        panel-init-list-count = <50>;
+        panel-init-list-line = <10>;
+        panel-init-list =
+                        <
+                            0x00 0x15 0x80 0xAB 0xFFF
+                            0x00 0x15 0x81 0x4B 0xFFF
+                            0x00 0x15 0x82 0x84 0xFFF
+                            0x00 0x15 0x83 0x88 0xFFF
+                            0x00 0x15 0x84 0xA8 0xFFF
+                            0x00 0x15 0x85 0xE3 0xFFF
+                            0x00 0x15 0x86 0xB8 0xFFF
+                            >;
         status = "disable";
     };
-# 1504 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
+
     adt07029bm30_7_IPS: lcd-panel@16{
         compatible = "adt,adt07029bm30-08_7_IPS";
         panel-if = <1>;
@@ -4187,9 +4186,9 @@
                 0x0 0x05 0x29 0x00 0xFFF>;
             status = "disable";
     };
-# 2745 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
+# 2681 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/anycloud_lcd.dtsi"
 };
-# 22 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts" 2
+# 22 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts" 2
 
 / {
     compatible = "anyka,ak3760e";
@@ -4198,7 +4197,7 @@
 };
 
 &gpio {
-# 47 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 47 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
     speak_pins: speak_pins {
         anyka,pins = <2>;
         anyka,function = <0>;
@@ -4309,11 +4308,11 @@
                             2
                             2
                             2>;
-     anyka,pull = <0x00010310 0x00010310 0x00010310 0x00010301 0x00010310 0x00010310>;
 
 
 
 
+        anyka,pull = <0x1010310>;
 
 
     };
@@ -4341,7 +4340,7 @@
         anyka,function = <0>;
         anyka,pull = <0x1010300>;
     };
-# 198 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 198 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
     mci1_pins: mci1_pins {
         anyka,pins = <16 17 18 19 20 21>;
         anyka,function = <2
@@ -4391,7 +4390,7 @@
     pinctrl-0 = <&uart0_pins>;
     status = "okay";
 };
-# 257 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 257 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
 &uart2 {
     pinctrl-names = "default";
     pinctrl-0 = <&uart2_pins>;
@@ -4437,22 +4436,7 @@
     status = "okay";
     #address-cells = <1>;
     #size-cells = <0>;
-    touch-screen@48 {
-            compatible = "goodix,gt911";
-            reg = <0x14>;
-
-            pinctrl-names = "default";
-            pinctrl-0 = <&goodx9xx_pins>;
-            irq-gpios = <&gpio 45 1>;
-            reset-gpios = <&gpio 44 1>;
-            TP_MAX_X = <1024>;
-            TP_MAX_Y = <600>;
-            interrupt-parent = <&gpio>;
-            interrupts = <45 1>;
-            interrupts-names = "irq-gpios";
-        status = "okay";
-    };
-
+# 318 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
      touch-screen@40 {
         compatible = "anyka,ak37e-i2c-touchscreen-gslX680";
         reg = <0x40>;
@@ -4691,7 +4675,7 @@
 
 &adc_dac {
     pinctrl-names = "default", "sleep", "pdm_pins";
-# 564 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 564 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
     status = "okay";
 
     dev0 {
@@ -4720,13 +4704,13 @@
 &pwm0 {
     pinctrl-names = "default";
     pinctrl-0 = <&pwm0_pins>;
-# 602 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 602 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
     period-ns = <10869565>;
  duty-ns = <10869565>;
     pwm-enable = <1>;
     status = "okay";
 };
-# 648 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 648 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
 &ethernet {
     pinctrl-names = "default", "sleep";
     pinctrl-0 = <&ethernet_rmii0_pins &ethernet_rmii0_rst_pins>;
@@ -4752,7 +4736,7 @@
 &mmc0 {
     bus-width = <0x4>;
     max-frequency = <50000000>;
-# 681 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 681 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
     non-removable;
 
 
@@ -4777,7 +4761,7 @@
 &mmc1 {
     bus-width = <0x4>;
     max-frequency = <50000000>;
-# 714 "/home/share/two_wire_project/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
+# 714 "/home/leo/workspace/MEIOU/SDK/AK37E_SDK_V1.05/os/kernel/arch/arm/boot/dts/EVB_CBDM_AK3760E_V1.0.1.dts"
     detect-gpio = <&gpio 85 1>;
 
     cap-sd-highspeed;

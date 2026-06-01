@@ -119,6 +119,7 @@ static int upgrade_version_check(const char *sour)
     return 1;
 }
 
+//解析升级文件
 static int upgrade_file_info_pares(const char *sour, upgrade_info *info_group, int *total, int info_max)
 {
     if (info_max == 0)
@@ -158,6 +159,7 @@ static int upgrade_file_info_pares(const char *sour, upgrade_info *info_group, i
     return upgrade_file_info_pares(start_str, info_group + 1, total, --info_max);
 }
 
+//升级镜像文件在存储设备中的基础偏移量
 static int upgrade_image_base_offset(const char *sour)
 {
     char *base = strstr(sour, UPGRADE_IMAGE_BASE_PATH);
@@ -192,7 +194,7 @@ static int upgrade_file_size(void)
     return size;
 }
 
-static int upgrade_env_img_pares(const char *sour)
+static int upgrade_env_img_parse(const char *sour)
 {
     int i;
     const char *p = NULL;
@@ -256,7 +258,7 @@ static int upgrade_env_img_pares(const char *sour)
     return 1;
 }
 
-static int upgrade_img_head_pares(const char *sour)
+static int upgrade_img_head_parse(const char *sour)
 {
     char buffer[1024] = {0};
     memcpy(buffer, sour, sizeof(buffer) - 1);
@@ -265,7 +267,7 @@ static int upgrade_img_head_pares(const char *sour)
 
     upgrade_image_base_offset(buffer);
 
-    upgrade_env_img_pares(buffer);
+    upgrade_env_img_parse(buffer);
 }
 
 static int update_flash_partition(void)
@@ -356,7 +358,7 @@ static int do_sd_upgrade(cmd_tbl_t *cmdtp, int flag, int argc, char *const argv[
 
     if (upgrade_version_check(upgrade.buffer))
     {
-        upgrade_img_head_pares(upgrade.buffer);
+        upgrade_img_head_parse(upgrade.buffer);
 
         update_flash_partition();
 

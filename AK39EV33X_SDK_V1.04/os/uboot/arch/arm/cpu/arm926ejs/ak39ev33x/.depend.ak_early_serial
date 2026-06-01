@@ -1,0 +1,4 @@
+ak_early_serial.o: ak_early_serial.c \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/asm/arch-ak39ev33x/ak_cpu.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/asm/arch-ak39ev33x/ak_l2buf.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/asm/arch-ak39ev33x/ak_types.h

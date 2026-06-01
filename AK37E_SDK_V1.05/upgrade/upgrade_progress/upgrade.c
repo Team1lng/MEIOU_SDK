@@ -507,7 +507,8 @@ static void run_system_bin(void){
 
 
 static void upgrade_pramer_init(void){
-	system("insmod /usr/modules/hi3881.ko");
+	//system("insmod /usr/modules/hi3881.ko");
+	system("insmod /usr/modules/rtl8731.ko");
 	system("insmod /usr/modules/ak_fb.ko");	
 	system("insmod /usr/modules/ak_gui.ko");
 	if(access(PHOTO_SRC_PATH,F_OK) != 0){

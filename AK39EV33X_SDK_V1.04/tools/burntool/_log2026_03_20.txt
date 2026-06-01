@@ -1,0 +1,44 @@
+
+
+=============Transc Information =============
+Print Time: 2026-03-20 14:03:52
+
+[14:03:52]GetLastError
+[14:03:52]USBName:E, idex:4, attachUSB_state:1
+[14:03:53]NULL
+
+
+=============Transc Information =============
+Print Time: 2026-03-20 14:03:57
+
+[14:03:57]GetLastError
+[14:03:57]USBName:E, idex:4, attachUSB_state:1
+[14:03:58]NULL
+
+
+=============Transc Information =============
+Print Time: 2026-03-20 14:04:18
+
+[14:04:18]87
+[14:04:18]deviceDesc NULL 
+[14:04:18]87
+[14:04:18]GetLastError
+[14:04:18]USBName:E, idex:4, attachUSB_state:1
+[14:04:19]NULL
+
+
+=============Transc Information =============
+Print Time: 2026-03-20 14:05:28
+
+[14:05:28]CreateFile hHubDevice null 
+[14:06:19]GetLastError
+[14:06:19]USBName:E, idex:4, attachUSB_state:1
+[14:06:20]NULL
+
+
+=============Transc Information =============
+Print Time: 2026-03-20 14:13:04
+
+[14:13:04]GetLastError
+[14:13:04]USBName:E, idex:4, attachUSB_state:1
+[14:13:05]NULL

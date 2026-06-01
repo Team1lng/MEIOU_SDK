@@ -393,6 +393,16 @@
 		status = "disable";
 	};
 
+    sim_i2c: sim_i2c {
+		compatible = "simulate_I2C";
+		status = "disable";
+	};
+
+    RFID_RC522: RFID_RC522 {
+		compatible = "RFID_RC522";
+		status = "disable";
+	};
+    
     _74hc595d_control: _74hc595d_control {
 		compatible = "leo__74hc595d_control";
 		status = "disable";

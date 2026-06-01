@@ -1,0 +1,2 @@
+ctype.o: ctype.c \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/ctype.h

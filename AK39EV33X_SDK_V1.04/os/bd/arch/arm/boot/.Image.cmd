@@ -1,0 +1,1 @@
+cmd_arch/arm/boot/Image := /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/../compilat_tool/arm-anykav500-linux-uclibcgnueabi/bin/arm-anykav500-linux-uclibcgnueabi-objcopy -O binary -R .comment -S  vmlinux arch/arm/boot/Image

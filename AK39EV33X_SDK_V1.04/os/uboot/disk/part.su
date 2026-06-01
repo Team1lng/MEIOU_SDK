@@ -1,0 +1,4 @@
+part.c:79:19:get_dev	0	static
+part.c:347:5:get_partition_info	0	static
+part.c:410:5:get_device	24	static
+part.c:435:5:get_device_and_partition	48	static

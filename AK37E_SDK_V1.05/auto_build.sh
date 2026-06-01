@@ -24,7 +24,7 @@ SelectWifiModel()
 {
     CONFIG_MK="config.mk"
     echo "Please select wifi model?"
-    select Wifi in "NO_WIFI" "atbm6031" "atbm6032" "rtl8188ftv" "rtl8189ftv" "ssv6x5x" "hi3881" "ws73v100"; 
+    select Wifi in "NO_WIFI" "atbm6031" "atbm6032" "rtl8188ftv" "rtl8189ftv" "ssv6x5x" "hi3881" "ws73v100" "rtl8731ftv"; 
         do echo "You have selected $Wifi"
         break
     done

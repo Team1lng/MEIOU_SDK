@@ -1,0 +1,1 @@
+cmd_fs/nfs_common/built-in.o :=  rm -f fs/nfs_common/built-in.o; /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/../compilat_tool/arm-anykav500-linux-uclibcgnueabi/bin/arm-anykav500-linux-uclibcgnueabi-ar rcsD fs/nfs_common/built-in.o

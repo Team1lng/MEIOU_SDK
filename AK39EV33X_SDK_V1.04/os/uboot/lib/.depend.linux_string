@@ -1,0 +1,20 @@
+linux_string.o: linux_string.c \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/ctype.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/string.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/types.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/config.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/posix_types.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/stddef.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/asm/posix_types.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/asm/types.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/compilat_tool/arm-anykav500-linux-uclibcgnueabi/lib/gcc/arm-anykav500-linux-uclibcgnueabi/4.9.4/include/stdbool.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/asm/string.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/config.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/config_cmd_defaults.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/config_defaults.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/configs/anycloud_ak39ev33x.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/configs/ak_board.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/asm/config.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/config_fallbacks.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/config_uncmd_spl.h \
+ /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/uboot/include/linux/linux_string.h

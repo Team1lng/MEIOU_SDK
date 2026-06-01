@@ -46,7 +46,7 @@ if [ -e /dev/mmcblk0p1 ]; then
         echo "Failed to mount SD card on $mount_point."
     fi
 
-elif [ -e /dev/mmcblk0 ]; then
+    elif [ -e /dev/mmcblk0 ]; then
     DEV="/dev/mmcblk0" # 定义 $DEV 变量
     echo "SD card inserted, starting to mount $DEV"
     # 创建挂载点

@@ -57,7 +57,7 @@ insmod /usr/modules/ak_mci.ko
 insmod /usr/modules/ak_otg_hs.ko
 insmod /usr/modules/ak_uio.ko
 insmod /usr/modules/exfat.ko
-#insmod /usr/modules/ts_gsl.ko
+insmod /usr/modules/ts_gsl.ko
 insmod /usr/modules/ts_icn85xx.ko
 insmod /usr/modules/yaffs2multi.ko
 

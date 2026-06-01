@@ -28,4 +28,4 @@ MODULE_ALIAS("of:N*T*Canyka,ak37d-ethernet*");
 MODULE_ALIAS("of:N*T*Canyka,ak37e-ethernet*");
 MODULE_ALIAS("of:N*T*Canyka,ak37e-ethernet1*");
 
-MODULE_INFO(srcversion, "774507321713AF769900267");
+MODULE_INFO(srcversion, "529DF948A768DDB31191E0A");

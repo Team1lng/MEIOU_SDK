@@ -16263,3 +16263,496 @@ ScanUDisk i = 4 m_udisk_state 2
 BT_DetachUSB i = 4 diskName = E index = 1
 WindowProc-->wParam: 7
 WindowProc-->wParam: 7
+*********************************************************************************
+Date: 2025-2-9 [17:12:17]Open burntool.exe
+--------------------------------------------------
+[17:12:18]Clear history logfiles:
+[17:12:18]End!
+--------------------------------------------------
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+WindowProc-->wParam: 7
+BT_Start 
+BT_Start_g_workTotalnum :1 
+!!sucesss
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+[17:15:01]close file
+
+
+
+*********************************************************************************
+Date: 2025-12-19 [11:48:05]Open burntool.exe
+--------------------------------------------------
+[11:48:05]Clear history logfiles:
+[11:48:05]End!
+--------------------------------------------------
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+WindowProc-->wParam: 7
+BT_Start 
+BT_Start_g_workTotalnum :1 
+!!sucesss
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+[11:58:43]close file
+
+
+
+*********************************************************************************
+Date: 2026-1-23 [17:52:21]Open burntool.exe
+--------------------------------------------------
+[17:52:21]Clear history logfiles:
+[17:52:21]End!
+--------------------------------------------------
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+BT_Start 
+BT_Start_g_workTotalnum :1 
+WindowProc-->wParam: 7
+!!terminate
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+BT_Start 
+BT_Start_g_workTotalnum :1 
+WindowProc-->wParam: 7
+!!terminate
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+BT_Start 
+BT_Start_g_workTotalnum :1 
+WindowProc-->wParam: 7
+!!terminate
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+BT_Start 
+BT_Start_g_workTotalnum :1 
+!!terminate
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = F
+BT_AttachUSB vol = 5 diskName = F m_udisk_state 0
+BT_AttachUSB2 0, attach_flag:0, auto_check:1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = F
+ScanUDisk i = 5 m_udisk_state 2
+BT_AttachUSB vol = 5 diskName = F m_udisk_state 2
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 5 m_udisk_state 2
+BT_DetachUSB i = 5 diskName = F index = 0
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+[18:04:36]close file
+
+
+
+*********************************************************************************
+Date: 2026-2-26 [15:56:00]Open burntool.exe
+--------------------------------------------------
+[15:56:00]Clear history logfiles:
+[15:56:00]End!
+--------------------------------------------------
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+WindowProc-->wParam: 7
+BT_Start 
+BT_Start_g_workTotalnum :1 
+!!terminate
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+BT_Start 
+BT_Start_g_workTotalnum :1 
+!!terminate
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+WindowProc-->wParam: 7
+BT_Start 
+BT_Start_g_workTotalnum :1 
+!!terminate
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+BT_Start 
+BT_Start_g_workTotalnum :1 
+!!terminate
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+[16:31:46]close file
+
+
+
+*********************************************************************************
+Date: 2026-2-26 [17:04:41]Open burntool.exe
+--------------------------------------------------
+[17:04:41]Clear history logfiles:
+[17:04:41]End!
+--------------------------------------------------
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = F
+BT_AttachUSB vol = 5 diskName = F m_udisk_state 0
+BT_AttachUSB2 0, attach_flag:0, auto_check:1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 5 m_udisk_state 2
+BT_DetachUSB i = 5 diskName = F index = 0
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = F
+BT_AttachUSB vol = 5 diskName = F m_udisk_state 0
+BT_AttachUSB2 0, attach_flag:0, auto_check:1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 5 m_udisk_state 2
+BT_DetachUSB i = 5 diskName = F index = 0
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = F
+BT_AttachUSB vol = 5 diskName = F m_udisk_state 0
+BT_AttachUSB2 0, attach_flag:0, auto_check:1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 5 m_udisk_state 2
+BT_DetachUSB i = 5 diskName = F index = 0
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+*********************************************************************************
+Date: 2026-4-22 [14:06:21]Open burntool.exe
+--------------------------------------------------
+[14:06:21]Clear history logfiles:
+[14:06:21]End!
+--------------------------------------------------
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+YYYYYYYYYYYYYYYY
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 3
+KKKKKKKKKKKKKKKK
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+BT_Start 
+BT_Start_g_workTotalnum :1 
+WindowProc-->wParam: 7
+!!sucesss
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+!!udisk
+BT_DetachUSB i = 4 diskName = E index = 1
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8000
+hDev_Broadcast_HDR->dbch_devicetype: 2
+DBT_DEVTYP_VOLUME
+udisk_cnt i = 1
+BT_AttachUSB diskName = E
+BT_AttachUSB vol = 4 diskName = E m_udisk_state 0
+BT_AttachUSB2 1, attach_flag:0, auto_check:1
+BT_Start 
+BT_Start_g_workTotalnum :1 
+WindowProc-->wParam: 7
+WindowProc-->wParam: 7
+WindowProc-->wParam: 8004
+DBT_DEVTYP_VOLUME!2
+udisk_cnt i = 0
+ScanUDisk i = 4 m_udisk_state 2
+BT_DetachUSB i = 4 diskName = E index = 0
+!!terminate
+WindowProc-->wParam: 7
+[14:12:30]close file
+
+
+

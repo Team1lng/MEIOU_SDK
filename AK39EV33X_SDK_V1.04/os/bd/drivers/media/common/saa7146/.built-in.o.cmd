@@ -1,0 +1,1 @@
+cmd_drivers/media/common/saa7146/built-in.o :=  rm -f drivers/media/common/saa7146/built-in.o; /home/leo/workspace/MEIOU/SDK/AK39EV33X_SDK_V1.04/os/../compilat_tool/arm-anykav500-linux-uclibcgnueabi/bin/arm-anykav500-linux-uclibcgnueabi-ar rcsD drivers/media/common/saa7146/built-in.o

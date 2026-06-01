@@ -10,6 +10,7 @@
 # 一键制作分区表
 rm env.img
 tr '\000' '\377' < /dev/zero | dd of=./env.img bs=1024 count=4
+#hlf:env_ak3761e_nor -> env_ak3760e_nor
 ./fw_setenv -s env_ak3761e_nor.cfg
 ./fw_printenv
 cp -rf env.img  ../burntool/env_ak3761e_nor.img
